@@ -213,7 +213,7 @@ static const char * const kNoFormats = "7-Zip cannot find the code that works wi
 static const char * const kUnsupportedArcTypeMessage = "Unsupported archive type";
 // static const char * const kUnsupportedUpdateArcType = "Can't create archive for that type";
 
-#ifndef Z7_EXTRACT_ONLY
+#if !defined(Z7_EXTRACT_ONLY) && !defined(kDefaultSfxModule)
 #define kDefaultSfxModule "7zCon.sfx"
 #endif
 
